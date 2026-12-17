@@ -36,3 +36,5 @@ This project analyzes supply chain operations using Power BI.
 ### 6. Demand Forecast & Risk
 ![Dashboard 6](Dashboard_SS6.png)
 
+
+
